@@ -99,3 +99,7 @@ Run the behaviour checks after building:
 ## Credits
 
 The idea was inspired by [Cat cursor](https://www.catcursor.space). Pawnter is a separate project, not affiliated with it, and all of its code, artwork and sounds are original.
+
+## License
+
+[MIT](LICENSE). This covers the code and the artwork.
